@@ -13,4 +13,4 @@
 * Many wooden medical crates appear as technical crates (BSG issue)
 * Clicking the 'eye' icon multiple times to view inventory while loading into a raid causes the secure container to disappear  (BSG issue)
 * BSG run a lot of code on a bots death, this causes a lot of stuttering (BSG issue)
-* A Threshold durability should never be negative on an active repair buff error occurs in client log (BSG issue)
+* A `Threshold durability should never be negative on an active repair buff` error occurs in client log (BSG issue)
