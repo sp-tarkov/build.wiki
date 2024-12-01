@@ -13,5 +13,11 @@
 * Cancelled offers on flea get stuck until game is restarted
 * It's possible to pick up the hard drive quest item without triggering Access the office in the quest Saving the mole by entering the room through a route other than the door
 * M4 bb magazines can be found as loot (this is by design)
-* Money must be in pockets or tactical vest to be used for in-raid services (BTR, transit)
+
+* Money must be in pockets or tactical vest to be used for in-raid services
+* New areas in woods/labs have reduced loot
+* Many wooden medical crates appear as technical crates
+* Clicking the 'eye' icon multiple times to view inventory while loading into a raid causes the secure container to disappear
+* BSG run a lot of code on a bots death, this causes a lot of stuttering
+* A `Threshold durability should never be negative on an active repair buff` error occurs in client log
 
