@@ -8,13 +8,12 @@
 * Buying an equipment preset that contains a weapon does not purchase the weapon base, only the attachments.
     * Ensure you have Show only functional items un-ticked
 * When in a trader buy screen, purchasing an item causes the players inventory filter icons to stop working
-* Emptying a bots magazine will show an error for the last bullet
 * The Streets and Ground zero navigation mesh has issues, this can cause bots to become stuck and causes the game logging hundreds of bot navigation errors, resulting in very low FPS until raid exit
 * Cancelled offers on flea get stuck until game is restarted
 * It's possible to pick up the hard drive quest item without triggering Access the office in the quest Saving the mole by entering the room through a route other than the door
 * M4 bb magazines can be found as loot (this is by design)
 * Money must be in pockets or tactical vest to be used for in-raid services
-* New areas in woods/labs have reduced loot
+* New areas in woods/labs has reduced loot
 * Many wooden medical crates appear as technical crates
 * Clicking the 'eye' icon multiple times to view inventory while loading into a raid causes the secure container to disappear
 * BSG run a lot of code on a bots death, this causes a lot of stuttering
