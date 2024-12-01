@@ -1,0 +1,17 @@
+* BSG have blacklisted a lot of high-level items from the flea. You can disable this blacklist by using a mod/editing configs/ragfair.json/dynamic/blacklist/enableBsgList/false
+* Rogues are insanely difficult, their behavior is the same as live
+* Tagging items in raid with special characters, e.g. , or " can corrupt the profile on exiting the raid
+* Using horde mode on maps such as Customs will cause large numbers of sniper scavs to spawn together in clumps, avoid using horde mode on all maps except factory
+* Receive All shows when nothing can be collected from mail
+* The first time you turn the generator on inside the hideout causes a bug where the client asks for it to be switched off instead of on, clicking the power button on/off again fixes this
+* Completing some quests does not immediately open up another quest. Some quests have multi-hour waits before appearing on a traders quest page
+* Buying an equipment preset that contains a weapon does not purchase the weapon base, only the attachments.
+    * Ensure you have Show only functional items un-ticked
+* When in a trader buy screen, purchasing an item causes the players inventory filter icons to stop working
+* Emptying a bots magazine will show an error for the last bullet
+* The Streets and Ground zero navigation mesh has issues, this can cause bots to become stuck and causes the game logging hundreds of bot navigation errors, resulting in very low FPS until raid exit
+* Cancelled offers on flea get stuck until game is restarted
+* It's possible to pick up the hard drive quest item without triggering Access the office in the quest Saving the mole by entering the room through a route other than the door
+* M4 bb magazines can be found as loot (this is by design)
+* Money must be in pockets or tactical vest to be used for in-raid services (BTR, transit)
+
