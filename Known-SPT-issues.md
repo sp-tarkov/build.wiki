@@ -9,4 +9,4 @@
 * Using a low hp medpack while extracting can result in a 0 resource item being left in your inventory
 * Lightkeeper does not give rewards in-game, they are sent by mail
 * The bitcoin counter in hideout is slightly desynced to your game client, your game will say a bitcoin is ready to collect but the server is ~5 minutes behind
-* New areas in woods/labs has a low volume of loot
+* New areas in woods/labs have a low volume of loot
