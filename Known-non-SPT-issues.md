@@ -18,4 +18,5 @@
 * Clicking the 'eye' icon multiple times to view inventory while loading into a raid causes the secure container to disappear
 * BSG run a lot of code on a bots death, this causes a lot of stuttering
 * A `Threshold durability should never be negative on an active repair buff` error occurs in client log
+* Searching a container in raid sometimes shows 3 duplicates
 
