@@ -19,4 +19,5 @@
 * BSG run a lot of code on a bots death, this causes a lot of stuttering
 * A `Threshold durability should never be negative on an active repair buff` error occurs in client log
 * Searching a container in raid sometimes shows 3 duplicates
+* ZSH helmet + plague mask appear together on bots, BSG have not flagged this combo as incompatable
 
