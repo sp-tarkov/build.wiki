@@ -1,5 +1,3 @@
-You should really [use the installer](https://hub.sp-tarkov.com/files/file/672-spt-installer/), but if you insist...
-
 1. Download Escape from Tarkov from: https://www.escapefromtarkov.com
 2. After installing EFT, copy the Tarkov installation folder to another location
 3. Rename the folder to something like `sptxxx` (`xxx` is the version number you are installing)
