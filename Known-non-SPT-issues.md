@@ -20,4 +20,4 @@
 * A `Threshold durability should never be negative on an active repair buff` error occurs in client log
 * Searching a container in raid sometimes shows 3 duplicates
 * ZSH helmet + plague mask appear together on bots, BSG have not flagged this combo as incompatable
-
+* Locales are replaced with long strings of letters and numbers when creating a character
