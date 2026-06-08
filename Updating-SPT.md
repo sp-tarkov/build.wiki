@@ -1,0 +1,1 @@
+See: https://wiki.sp-tarkov.com/en/Updating_SPT
